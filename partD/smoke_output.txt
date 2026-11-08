@@ -1,0 +1,20 @@
+[PASS] valid request returns predictions      status=200 predictions=[62.1, 165.2]
+[PASS] model_version matches                  got=v1 expected=v1
+[PASS] sanity: longer distance not shorter    10 km -> 36.3 min, 60 km -> 165.2 min
+[PASS] sanity: heavier traffic not shorter    traffic 0.1 -> 105.1 min, 0.9 -> 139.3 min
+[PASS] sanity: more stops not shorter         2 stops -> 53.4 min, 15 stops -> 109.7 min
+[PASS] invalid input -> 422                   hour=25 / infeasible / empty batch -> [422, 422, 422]
+[PASS] batch order preserved                  batch=[23.4, 242.6, 87.9] singles=[23.4, 242.6, 87.9]
+[PASS] latency p95 within limit               p95=9.9 ms over 50 requests (limit 80.0)
+
+8/8 checks passed -> RELEASE OK
+[PASS] valid request returns predictions      status=200 predictions=[64.0, 143.1]
+[PASS] model_version matches                  got=v2 expected=v2
+[PASS] sanity: longer distance not shorter    10 km -> 37.5 min, 60 km -> 143.1 min
+[PASS] sanity: heavier traffic not shorter    traffic 0.1 -> 88.1 min, 0.9 -> 151.0 min
+[PASS] sanity: more stops not shorter         2 stops -> 55.7 min, 15 stops -> 109.6 min
+[PASS] invalid input -> 422                   hour=25 / infeasible / empty batch -> [422, 422, 422]
+[PASS] batch order preserved                  batch=[26.5, 237.1, 88.7] singles=[26.5, 237.1, 88.7]
+[PASS] latency p95 within limit               p95=67.5 ms over 50 requests (limit 80.0)
+
+8/8 checks passed -> RELEASE OK

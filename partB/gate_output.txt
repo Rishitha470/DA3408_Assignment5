@@ -1,0 +1,10 @@
+thresholds: defaults
+prod      : {'mae': 11.955, 'mae_rush': 19.68, 'mae_rain': 11.623, 'p95_ms': 8.267}
+candidate : {'mae': 6.105, 'mae_rush': 8.58, 'mae_rain': 6.285, 'p95_ms': 7.68}
+criteria  : {'mae_gain': True, 'latency_p95': True, 'no_rush_regression': True, 'no_rain_regression': True}
+rel_gain  : 0.4893   PROMOTE = True
+thresholds: {'min_rel_gain': 0.6}
+prod      : {'mae': 11.955, 'mae_rush': 19.68, 'mae_rain': 11.623, 'p95_ms': 2.293}
+candidate : {'mae': 6.105, 'mae_rush': 8.58, 'mae_rain': 6.285, 'p95_ms': 1.957}
+criteria  : {'mae_gain': False, 'latency_p95': True, 'no_rush_regression': True, 'no_rain_regression': True}
+rel_gain  : 0.4893   PROMOTE = False

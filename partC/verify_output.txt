@@ -1,0 +1,16 @@
+Ray CPUs: 2.0   CPU per replica: 0.25
+Candidate autoscaling_config: {'min_replicas': 1, 'max_replicas': 3, 'target_ongoing_requests': 2, 'upscale_delay_s': 5, 'downscale_delay_s': 60}
+
+(a) weight=0.2: 0.208 of 1000 customers on v2 (allowed 0.16-0.24)
+    PASS
+(b) second call for 200 customers: 0 changed arm
+    PASS
+(c) after redeploying the identical app: 0 of 200 changed arm
+    PASS
+(d) weight 0.2 -> 0.5: v2 share now 0.520; 208 former v2 customers, 0 moved back to v1
+    PASS
+(e) X-Beta: 1 for 50 v1 customers -> 50/50 served by v2; without header still v1: True
+    PASS
+
+ALL CHECKS PASSED
+[33m(raylet)[0m Task ServeController.graceful_shutdown failed. There are infinite retries remaining, so the task will be retried. Error: The actor is dead because it was killed by `ray.kill`.

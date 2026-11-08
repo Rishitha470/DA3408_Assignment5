@@ -1,0 +1,7 @@
+requests sent to each server : 200
+versions answering           : prod=['v1'] cand=['v2']
+(i)  mean |prod - cand|       : 9.48 min
+(ii) share with |diff| > 10   : 35.0 %
+(iii) p95 latency prod        : 30.3 ms
+     p95 latency candidate    : 28.2 ms
+     max |diff|               : 51.7 min
